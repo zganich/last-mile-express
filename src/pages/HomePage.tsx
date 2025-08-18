@@ -95,7 +95,7 @@ const HomePage: React.FC = () => {
               fontStyle: 'italic'
             }}
           >
-            Last Updated: {new Date().toLocaleString()}
+            Last Updated: August 17, 2025 - 6:45 PM MDT
           </Typography>
           <Typography 
             variant="h1" 
