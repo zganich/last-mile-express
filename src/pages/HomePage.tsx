@@ -88,6 +88,16 @@ const HomePage: React.FC = () => {
       >
         <Container maxWidth="lg">
           <Typography 
+            variant="h6" 
+            sx={{ 
+              mb: 2, 
+              color: '#60A5FA',
+              fontStyle: 'italic'
+            }}
+          >
+            Last Updated: {new Date().toLocaleString()}
+          </Typography>
+          <Typography 
             variant="h1" 
             sx={{ 
               mb: 4, 
